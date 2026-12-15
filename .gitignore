@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Assessment data & generated binaries (keep repo lightweight)
+data/*.csv
+models/*.joblib
+models/*.pkl
+models/*.cbm
+scorer_results/*.png
+reports/*.pdf
+reports/figures/*.png
+validation_predictions.csv
+
+# Environments & IDE
+.venv/
+venv/
+.env
+.vscode/

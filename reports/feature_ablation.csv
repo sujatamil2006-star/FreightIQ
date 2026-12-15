@@ -1,0 +1,6 @@
+feature_set,groups,n_features,fold1_aug_mae,fold2_sep_mae,fold3_oct_mae,mean_mae
+Transportation_Only,transportation,20,109.06548275485011,112.6803939650794,117.81761874279388,113.18783182090779
+Trans+Geographical,transportation+geographical,46,95.06786305623386,98.40049732787757,102.320929602402,98.59642999550448
+Trans+Geo+Temporal_DoW,transportation+geographical+temporal,50,91.97831041150646,95.87583718923939,99.67239094713656,95.84217951596081
+Trans+Geo+Temporal+Market,transportation+geographical+temporal+market,60,144.5882984743496,142.4032359910389,121.11883038847564,136.0367882846214
+All_Features_With_Calendar,transportation+geographical+temporal+market+calendar_extended,70,146.18759340381592,109.91796935415421,124.209261971479,126.77160824314971
