@@ -11,10 +11,8 @@ data/*.csv
 models/*.joblib
 models/*.pkl
 models/*.cbm
-scorer_results/*.png
 reports/*.pdf
 reports/figures/*.png
-validation_predictions.csv
 
 # Environments & IDE
 .venv/

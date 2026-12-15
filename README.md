@@ -43,7 +43,7 @@ FreightIQ/
 ├── score.py                                # Official assessment validation & chart script
 ├── pyproject.toml
 ├── requirements.txt
-└── validation_predictions.csv              # Final 12,000-row submission [gitignored]
+└── validation_predictions.csv              # Final 12,000-row submission
 ```
 
 ---
@@ -69,7 +69,7 @@ Place the supplied assessment CSV files into `data/` and `score.py` in the repos
 - `data/december-chart-inputs.csv`
 - `score.py`
 
-*(Raw CSVs, trained `.joblib` binaries, generated prediction outputs, and PDF/PNG artifacts are excluded via `.gitignore` to keep the repository lightweight.)*
+*(Raw input datasets in `data/` and trained `.joblib` binaries in `models/` are excluded via `.gitignore` to keep the repository lightweight, while `validation_predictions.csv` and `scorer_results/candidate_december.png` are included for submission verification.)*
 
 ---
 
